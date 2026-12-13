@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AURELIA | Where knowledge becomes clarity</title>
+  <meta name="description" content="AURELIA is a personal knowledge workspace, currently in development.">
+  <!-- Fonts (the page still works offline using fallback fonts) -->
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="nav container" aria-label="Main">
+      <a href="#home" class="logo">AURELIA</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-links">Menu</button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#get-started" class="btn small">Get Started</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero container" id="home">
+      <h1>Where knowledge becomes clarity.</h1>
+      <p class="lead">AURELIA will bring your documents, questions and study tools into one calm workspace, so you can find what matters and remember it.</p>
+      <div class="actions">
+        <button type="button" class="btn open-demo">Get Started</button>
+        <a href="#features" class="btn outline">Explore Features</a>
+      </div>
+
+      <!-- Product preview (a mockup with sample content) -->
+      <div class="mockup" role="img" aria-label="Preview of the AURELIA dashboard showing a document library, a highlighted passage, an answer and tasks">
+        <aside class="side">
+          <strong>My library</strong>
+          <span class="file active">Biology notes</span>
+          <span class="file">Design history</span>
+          <span class="file">Research plan</span>
+        </aside>
+        <div class="doc">
+          <strong>Biology notes</strong>
+          <p>Plants capture light in their chloroplasts. <mark>Photosynthesis turns light, water and carbon dioxide into glucose and oxygen.</mark> The glucose stores energy for growth.</p>
+          <div class="bar"></div><div class="bar short"></div>
+        </div>
+        <div class="panel">
+          <div class="answer">
+            <strong>What does photosynthesis produce?</strong>
+            <p>Glucose and oxygen.</p>
+            <small>Source: the highlighted line</small>
+          </div>
+          <div class="tasks">
+            <strong>Today</strong>
+            <p>☑ Read chapter 3</p>
+            <p>☐ Review 12 flashcards</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="section container" id="features">
+      <h2>What AURELIA is being built to do</h2>
+      <p class="lead">These features are planned. Today’s page is the first step.</p>
+      <div class="grid">
+        <article class="card lavender"><h3>Smart Document Library</h3><p>Keep your notes and files organised and easy to find.</p></article>
+        <article class="card peach"><h3>AI-Powered Answers</h3><p>Ask questions and get answers drawn from your own documents.</p></article>
+        <article class="card blue"><h3>Smart Summaries</h3><p>Turn long reading into the key points.</p></article>
+        <article class="card sage"><h3>Flashcards &amp; Quizzes</h3><p>Practise what you read and check what you remember.</p></article>
+        <article class="card peach"><h3>Task Management</h3><p>Plan study and project tasks beside your material.</p></article>
+        <article class="card lavender"><h3>Knowledge Insights</h3><p>See which topics you know well and which need another look.</p></article>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+      <div class="container about-inner">
+        <h2>Less searching, more understanding</h2>
+        <p>Notes, readings and to-dos often live in different places. AURELIA’s purpose is to gather them into one space that helps students, researchers and curious people understand what they save, not just store it.</p>
+      </div>
+    </section>
+
+    <!-- Final call to action -->
+    <section class="section container" id="get-started">
+      <div class="cta">
+        <h2>Ready for a clearer way to learn?</h2>
+        <p>Try the demo sign-up. Nothing is sent or saved.</p>
+        <button type="button" class="btn open-demo">Get Started</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <a href="#home" class="logo">AURELIA</a>
+    <nav aria-label="Footer">
+      <a href="#home">Home</a>
+      <a href="#features">Features</a>
+      <a href="#about">About</a>
+      <a href="#get-started">Get Started</a>
+    </nav>
+    <p>© <span id="year">2026</span> AURELIA. All rights reserved.</p>
+  </footer>
+
+  <!-- Demo pop-up opened by the Get Started buttons -->
+  <dialog id="demo">
+    <h2>Join the preview</h2>
+    <p>This is a demo. Your email stays in your browser and is not saved.</p>
+    <form id="demo-form">
+      <label for="email">Email address</label>
+      <input type="email" id="email" required placeholder="you@example.com">
+      <button type="submit" class="btn">Try demo sign-up</button>
+    </form>
+    <p id="message" role="status"></p>
+    <button type="button" class="btn outline" id="close-demo">Close</button>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
